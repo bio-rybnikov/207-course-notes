@@ -27,22 +27,25 @@ interface Chargeable {
 '       types.
 abstract class Vehicle {
   # make : String
+  + Vehicle(make : String) : void
   + maxSpeed(): int
 }
 
 class Car {
   # make : String
+  + Car(make : String) : void
   + maxSpeed(): int
 }
 
 class ElectricCar {
   - batteryLevel : int
   # make : String
+  + ElectricCar(make : String) : void
   + maxSpeed(): int
+  + charge() : void
 }
 
 Car    <|-- ElectricCar
 Vehicle    <|-- Car
-Vehicle    <|-- ElectricCar
 Chargeable <|.. ElectricCar
 @enduml
