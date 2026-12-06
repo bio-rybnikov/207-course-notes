@@ -43,5 +43,6 @@ class ElectricCar {
 
 Car    <|-- ElectricCar
 Vehicle    <|-- Car
+Vehicle    <|-- ElectricCar
 Chargeable <|.. ElectricCar
 @enduml
